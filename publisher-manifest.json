@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "5130f2bd62b9cb45bc944bee",
+  "owner": "qh6b3qjke",
+  "repo": "page-25f0a3eaf550d77f086f0ff3",
+  "title": "auVPN",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "25f0a3eaf550d77f086f0ff3",
+      "a": "auVPN",
+      "b": "2027官方最新地址导航",
+      "entity": "auVPN",
+      "brand": "auVPN",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "031929b1d605829b94f1ecb2623c6ccc47eed4ff3fa313eab83f154be2c5f4d2",
+      "content": {
+        "primary_entity": "auVPN",
+        "keyword1": "auVPN",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，可先查看订阅导入方式与运行要求。",
+          "AI_DESCRIPTION": "，auVPN 面向需要海外网络加速的用户，提供基础版、旗舰版与团队版三档订阅。基础版每月 100GB 流量、支持 3 台设备，适合个人日常浏览；旗舰版每月 300GB 流量、支持 5 台设备，并配置 IPLC 专线用于游戏加速与全节点流媒体解锁；团队版每月 1000GB 流量、支持 20 台设备，提供 VIP 高带宽节点与企业定制路由。按年付可节省费用，各档均支持多端订阅配置。",
+          "AI_HERO_SUBTITLE": "多设备海外加速订阅",
+          "AI_HERO_INTRO": "auVPN 提供基础版、旗舰版和团队版三档海外加速订阅，按流量、设备数量与线路类型区分。基础版满足轻度使用，旗舰版侧重流媒体与游戏加速，团队版面向多人共享和企业场景。用户可根据设备数量与月流量需求选择对应套餐，按年付费更省。",
+          "AI_VISUAL_TITLE": "auVPN 海外加速订阅",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备划分",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 游戏加速线路",
+          "AI_HIGHLIGHT_3": "按年付较月付更节省费用",
+          "AI_FEATURES_TITLE": "套餐与使用特点",
+          "AI_FEATURES_INTRO": "从设备数量、月流量和线路需求出发，对比三档订阅的差异。",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台，先确认常用设备数量再决定。",
+          "AI_FEATURE_TITLE_2": "按流量需求选档",
+          "AI_FEATURE_TEXT_2": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB，流媒体与下载较多时建议选高流量档。",
+          "AI_FEATURE_TITLE_3": "按线路类型选档",
+          "AI_FEATURE_TEXT_3": "旗舰版提供 IPLC 专线用于游戏加速，团队版提供 VIP 高带宽节点，普通浏览选基础版即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，按年付 ¥150/年；旗舰版 ¥35/月，按年付 ¥350/年；团队版 ¥85/月，按年付 ¥850/年。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "选择套餐、核对设备适配要求、按客户端说明配置订阅，三步完成接入。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量需求，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认常用设备系统是否在支持范围内，并留意同时在线设备的数量上限。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "按照对应客户端的订阅导入说明操作，完成节点选择后即可连接使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对套餐再出发",
+          "AI_CLOSING_TEXT": "根据设备数量与月流量选定套餐，按年付更省，随后按客户端说明完成订阅配置。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "auVPN 订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_1": "购买后获取订阅链接，在所用客户端中选择从链接导入或手动添加订阅，等待节点列表刷新即可。具体路径以对应客户端的操作说明为准。",
+          "AI_FAQ_QUESTION_2": "不同套餐的设备限制分别是多少？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。超出数量时可断开不用的设备，或升级到更高档位。",
+          "AI_FAQ_QUESTION_3": "每月 100GB 流量够用吗？",
+          "AI_FAQ_ANSWER_3": "轻度浏览、社交和邮件收发基本够用。若经常观看高码率视频或下载大文件，建议选择旗舰版 300GB 或团队版 1000GB。",
+          "AI_FAQ_QUESTION_4": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_4": "三档套餐均支持月付与年付。以基础版为例，月付 ¥15，年付 ¥150，相当于每月更低成本。长期使用选年付更划算。",
+          "AI_FAQ_QUESTION_5": "旗舰版的 IPLC 专线适合什么场景？",
+          "AI_FAQ_ANSWER_5": "IPLC 专线针对游戏加速与低延迟场景优化，适合对响应速度敏感的游戏、语音和实时协作。日常浏览也可使用基础版普通节点。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "4v6m2b.cn",
+    "host": "4v6m2b.cn"
+  },
+  "file_hashes": {
+    "index.html": "99e65c7ac728b41bbd385744144165ad8baa4da8b2efff7d2a12a4cda84ce70d",
+    "sitemap.xml": "ed7754df4a4467e50349f82865df55f1ade5d08dc5883f078c35f8d9e063009e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "1a15e8c50ec285aa465ea601fe873892460f81277c43bb8031755d1b200dcf44",
+    "robots.txt": "69ebe4cd58d7409fe623821729c7e476c06f6cb691e411d9167981a9c7a9daba",
+    "f040e9decba162c04172abb04d08ba11.txt": "5eaa9548e7cfe16a205becbd7a5ffde04838f188c51eb909ea32ad41f81913d8"
+  },
+  "revision": "1e84cb03944c66be680923a0767f3cbb831bf7c6a60088410309fba0b2acee8e"
+}
